@@ -1,0 +1,32 @@
+{
+  "name": "pi-scrollback",
+  "version": "0.1.0",
+  "description": "Pi extension: keep terminal scrollback when /new (or other session changes you pick) redraws the screen in regular TUI mode.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "scrollback"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dennisme/pi-scrollback.git"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/scrollback.ts"
+    ]
+  },
+  "files": [
+    "extensions",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts"
+  }
+}
