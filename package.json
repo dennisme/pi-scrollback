@@ -28,5 +28,8 @@
   },
   "scripts": {
     "test": "node --test test/*.test.ts"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-tui": "^1.11.0"
   }
 }

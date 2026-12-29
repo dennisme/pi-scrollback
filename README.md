@@ -46,6 +46,8 @@ npm test
 pi --tui-mode regular -e ./extensions/scrollback.ts
 ```
 
+`test/pi-tui.test.ts` checks that the installed `@earendil-works/pi-tui` still erases scrollback with `\x1b[3J`. After a pi release, run `npm update && npm test` to catch a change.
+
 ## License
 
 MIT
